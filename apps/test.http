@@ -1,0 +1,36 @@
+# POST http://localhost:3000/auth/register
+# Content-Type: application/json
+
+# {
+#  "email":"test2@test.com",
+#  "password":"12345678"
+# }
+
+# POST http://localhost:3000/auth/login
+# Content-Type: application/json
+
+# {
+#  "email":"test2@test.com",
+#  "password":"12345678"
+# }
+
+# POST http://localhost:3000/blogs
+# Content-Type: application/json
+# Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbW0xbnkxMWcwMDAweWZsY2c1aHFycXZuIiwiaWF0IjoxNzcyMDEzMzAwLCJleHAiOjE3NzIwOTk3MDB9.Jds4hrQmHcUq5e5IerG_g8JBJ0pDLzmtvJ_9PcFPYNQ
+
+# {
+#   "title": "My First Blog",
+#   "content": "Hello world",
+#   "isPublished": true
+# }
+
+#   GET http://localhost:3000/blogs
+#   Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbW0xbnkxMWcwMDAweWZsY2c1aHFycXZuIiwiaWF0IjoxNzcyMDEzMzAwLCJleHAiOjE3NzIwOTk3MDB9.Jds4hrQmHcUq5e5IerG_g8JBJ0pDLzmtvJ_9PcFPYNQ
+
+#  DELETE http://localhost:3000/blogs/cmm1uzyen0002yflcwo1g6o9d
+#  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiJjbW0xbnkxMWcwMDAweWZsY2c1aHFycXZuIiwiaWF0IjoxNzcyMDEzMzAwLCJleHAiOjE3NzIwOTk3MDB9.Jds4hrQmHcUq5e5IerG_g8JBJ0pDLzmtvJ_9PcFPYNQ
+
+
+# GET http://localhost:3000/public/feed
+
+GET http://localhost:3000/public/blogs/my-first-blog

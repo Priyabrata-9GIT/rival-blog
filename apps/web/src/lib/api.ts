@@ -4,6 +4,24 @@ export async function apiFetch(
   url: string,
   options?: RequestInit
 ) {
-  const res = await fetch(API_URL + url, options);
+
+  const token =
+    typeof window !== "undefined"
+      ? localStorage.getItem("token")
+      : null;
+
+  const res = await fetch(API_URL + url, {
+
+    headers: {
+      "Content-Type": "application/json",
+      ...(token && {
+        Authorization: `Bearer ${token}`,
+      }),
+    },
+
+    ...options,
+
+  });
+
   return res.json();
 }
